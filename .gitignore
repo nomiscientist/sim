@@ -42,12 +42,7 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # env files
-.env
 *.env
-.env.local
-.env.development
-.env.test
-.env.production
 
 # vercel
 .vercel
@@ -74,3 +69,5 @@ uploads/
 collector-config.yaml
 docker-compose.collector.yml
 start-collector.sh
+config.bat
+node_modules

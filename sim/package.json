@@ -5,10 +5,10 @@
   "license": "Apache-2.0",
   "type": "module",
   "scripts": {
-    "dev": "next dev --turbo",
-    "dev:classic": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev --turbo",
+    "dev:classic": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
@@ -23,8 +23,8 @@
     "cli:dev": "npm run build -w packages/simstudio && cd packages/simstudio && node ./dist/index.js",
     "cli:publish": "cd packages/simstudio && npm publish",
     "cli:start": "cd packages/simstudio && node ./dist/index.js start",
-    "build:standalone": "node scripts/build-standalone.js",
-    "build:cli": "npm run cli:build && npm run build:standalone",
+    "build:standalone": "node init && node scripts/build-standalone.js",
+    "build:cli": "node init && npm run cli:build && npm run build:standalone",
     "publish:cli": "npm run build:cli && npm run cli:publish"
   },
   "dependencies": {
